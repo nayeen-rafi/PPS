@@ -1,0 +1,18 @@
+#include <stdio.h>
+#include <math.h>
+
+int main(){
+
+    int x;
+
+    scanf("%d", &x);
+
+    if( x >= 18){
+        printf("Eligible\n");
+    }
+    else{
+        printf("Not Eligible\n");
+    }
+    
+    return 0;
+}
